@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../ArduinoAndESP32_BT_Android_By_AI2/ESP32SampleCode"
+		},
+		{
+			"name": ".vscode",
+			"path": "../../../../../ArduinoAndESP32_BT_Android_By_AI2/ESP32SampleCode/.vscode"
+		},
+		{
+			"name": "inetpub",
+			"path": "../../../../../../../../../inetpub"
+		}
+	],
+	"settings": {}
+}
